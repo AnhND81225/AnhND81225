@@ -24,7 +24,7 @@
 <details>
 <summary>Language breakdown</summary>
 
-**TypeScript** 43.6% · **JavaScript** 28.7% · **Java** 15.0% · **CSS** 6.2% · **HTML** 6.2%
+**TypeScript** 43.9% · **JavaScript** 28.6% · **Java** 14.7% · **CSS** 6.5% · **HTML** 6.0%
 
 </details>
 
@@ -46,6 +46,6 @@ Spring Security · JWT · JPA / Hibernate · Docker · Flyway · GitHub Actions 
 
 ---
 
-<sub>The pulse uses GitHub contribution counts, including commits, pull requests, reviews, and issues. One beat per day; beat height reflects activity. Updated daily · 10 Dec 2026.</sub>
+<sub>The pulse uses GitHub contribution counts, including commits, pull requests, reviews, and issues. One beat per day; beat height reflects activity. Updated daily · 11 Dec 2026.</sub>
 
 <sub>Visual inspiration: [3D Contribution Tower](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/03-3d-immersive/3d-contribution-tower) · [Activity Pulse](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/05-dashboard/activity-pulse).</sub>
