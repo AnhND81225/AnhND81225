@@ -24,7 +24,7 @@
 <details>
 <summary>Language breakdown</summary>
 
-**TypeScript** 44.4% · **JavaScript** 28.6% · **Java** 14.2% · **CSS** 6.7% · **HTML** 5.8%
+**TypeScript** 36.9% · **Java** 25.4% · **JavaScript** 24.6% · **CSS** 5.6% · **HTML** 4.8%
 
 </details>
 
@@ -38,14 +38,14 @@ Spring Security · JWT · JPA / Hibernate · Docker · Flyway · GitHub Actions 
 ### Projects
 
 - <a href="https://github.com/AnhND81225/ai-study-assistant-platform">ai-study-assistant-platform</a>
+- <a href="https://github.com/AnhND81225/BandUp_AI_BE">BandUp_AI_BE</a>
 - <a href="https://github.com/AnhND81225/BandUp_AI_FE">BandUp_AI_FE</a>
 - <a href="https://github.com/AnhND81225/MusicWeb_Severlet_JSP">MusicWeb_Severlet_JSP</a>
-- <a href="https://github.com/AnhND81225/NguyenDucAnh-AWS">NguyenDucAnh-AWS</a>
 
 [All repositories →](https://github.com/AnhND81225?tab=repositories)
 
 ---
 
-<sub>The pulse uses GitHub contribution counts, including commits, pull requests, reviews, and issues. One beat per day; beat height reflects activity. Updated daily · 16 Dec 2026.</sub>
+<sub>The pulse uses GitHub contribution counts, including commits, pull requests, reviews, and issues. One beat per day; beat height reflects activity. Updated daily · 17 Dec 2026.</sub>
 
 <sub>Visual inspiration: [3D Contribution Tower](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/03-3d-immersive/3d-contribution-tower) · [Activity Pulse](https://github.com/beydemirfurkan/awesome-github-profile/tree/main/templates/05-dashboard/activity-pulse).</sub>
